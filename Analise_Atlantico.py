@@ -22,7 +22,7 @@ try:
         df_raw = pd.read_excel(uploaded_file)
     else:
         df_raw = pd.read_csv(uploaded_file, encoding='utf-8', sep=',', on_bad_lines='skip')
-    st.success(f"Arquivo **{uploaded_file.name}** carregado → {len(df_raw):,} linhas")
+
 except Exception as e:
     st.error(f"Erro ao ler o arquivo: {e}")
     st.stop()
