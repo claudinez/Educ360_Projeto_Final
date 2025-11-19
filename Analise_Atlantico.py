@@ -1,4 +1,4 @@
-# analise_atlantico.py → VERSÃO FINAL 100% FUNCIONAL (sem erros)
+# analise_atlantico.py
 
 import streamlit as st
 import pandas as pd
